@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/hero.svg?v=3" alt="Ravindu Sankalpa, AI Engineer, Sri Lanka" width="100%">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/hero.svg?v=4" alt="Ravindu Sankalpa, AI Engineer, Sri Lanka" width="100%">
 </p>
 
 <p align="center">
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/stats.svg?v=3" alt="GitHub statistics and languages" width="100%">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/stats.svg?v=4" alt="GitHub statistics and languages" width="100%">
 </p>
 
 <p align="center">
@@ -15,20 +15,18 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/github-glow-dance.svg?v=3" alt="Green glow-stick dancers" width="100%">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/github-glow-dance.svg?v=4" alt="Green glow-stick dancers" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/trophies.svg?v=3" alt="GitHub trophies" width="100%">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/trophies.svg?v=4" alt="GitHub trophies" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/title-stack.svg?v=3" alt="Tech Stack and Tools" width="100%">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/title-stack.svg?v=4" alt="Tech Stack and Tools" width="100%">
 </p>
 
-<div align="center">
-
-<p align="center"><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-languages.svg?v=3" alt="Languages" height="30"></p>
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-languages.svg?v=4" alt="Languages" height="30"></p>
 
 ![Python](https://img.shields.io/badge/Python-0c3a24?style=for-the-badge&logo=python&logoColor=8dffc0)
 ![Java](https://img.shields.io/badge/Java-0c3a24?style=for-the-badge&logo=java&logoColor=8dffc0)
@@ -43,7 +41,7 @@
 ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-0c3a24?style=for-the-badge&logo=windows-terminal&logoColor=8dffc0)
 ![.NET](https://img.shields.io/badge/.NET-0c3a24?style=for-the-badge&logo=dotnet&logoColor=8dffc0)
 
-<p align="center"><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-frameworks.svg?v=3" alt="Frameworks & Libraries" height="30"></p>
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-frameworks.svg?v=4" alt="Frameworks & Libraries" height="30"></p>
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-0c3a24?style=for-the-badge&logo=tensorflow&logoColor=8dffc0)
 ![Keras](https://img.shields.io/badge/Keras-0c3a24?style=for-the-badge&logo=keras&logoColor=8dffc0)
@@ -60,7 +58,7 @@
 ![Node.js](https://img.shields.io/badge/Node.js-0c3a24?style=for-the-badge&logo=node.js&logoColor=8dffc0)
 ![Yarn](https://img.shields.io/badge/Yarn-0c3a24?style=for-the-badge&logo=yarn&logoColor=8dffc0)
 
-<p align="center"><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-data.svg?v=3" alt="Data & Visualization" height="30"></p>
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-data.svg?v=4" alt="Data & Visualization" height="30"></p>
 
 ![MySQL](https://img.shields.io/badge/MySQL-0c3a24?style=for-the-badge&logo=mysql&logoColor=8dffc0)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0c3a24?style=for-the-badge&logo=mongodb&logoColor=8dffc0)
@@ -69,7 +67,7 @@
 ![Snowflake](https://img.shields.io/badge/Snowflake-0c3a24?style=for-the-badge&logo=snowflake&logoColor=8dffc0)
 ![Firebase](https://img.shields.io/badge/Firebase-0c3a24?style=for-the-badge&logo=firebase&logoColor=8dffc0)
 
-<p align="center"><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-tools.svg?v=3" alt="Tools & Platforms" height="30"></p>
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-tools.svg?v=4" alt="Tools & Platforms" height="30"></p>
 
 ![Git](https://img.shields.io/badge/Git-0c3a24?style=for-the-badge&logo=git&logoColor=8dffc0)
 ![GitHub](https://img.shields.io/badge/GitHub-0c3a24?style=for-the-badge&logo=github&logoColor=8dffc0)
@@ -85,7 +83,7 @@
 ![CMake](https://img.shields.io/badge/CMake-0c3a24?style=for-the-badge&logo=cmake&logoColor=8dffc0)
 ![Meta](https://img.shields.io/badge/Meta-0c3a24?style=for-the-badge&logo=meta&logoColor=8dffc0)
 
-<p align="center"><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-cloud.svg?v=3" alt="Cloud & Big Data" height="30"></p>
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-cloud.svg?v=4" alt="Cloud & Big Data" height="30"></p>
 
 ![AWS](https://img.shields.io/badge/AWS-0c3a24?style=for-the-badge&logo=amazon-aws&logoColor=8dffc0)
 ![Azure](https://img.shields.io/badge/Azure-0c3a24?style=for-the-badge&logo=microsoft-azure&logoColor=8dffc0)
@@ -96,12 +94,12 @@
 ![Apache Hadoop](https://img.shields.io/badge/Apache_Hadoop-0c3a24?style=for-the-badge&logo=apachehadoop&logoColor=8dffc0)
 ![CUDA](https://img.shields.io/badge/CUDA-0c3a24?style=for-the-badge&logo=nvidia&logoColor=8dffc0)
 
-<p align="center"><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-iot.svg?v=3" alt="IoT & Embedded" height="30"></p>
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-iot.svg?v=4" alt="IoT & Embedded" height="30"></p>
 
 ![ESP32](https://img.shields.io/badge/ESP32-0c3a24?style=for-the-badge&logo=esphome&logoColor=8dffc0)
 ![Arduino](https://img.shields.io/badge/Arduino-0c3a24?style=for-the-badge&logo=arduino&logoColor=8dffc0)
 
-<p align="center"><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-design.svg?v=3" alt="Design & Creative" height="30"></p>
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-design.svg?v=4" alt="Design & Creative" height="30"></p>
 
 ![Figma](https://img.shields.io/badge/Figma-0c3a24?style=for-the-badge&logo=figma&logoColor=8dffc0)
 ![Canva](https://img.shields.io/badge/Canva-0c3a24?style=for-the-badge&logo=Canva&logoColor=8dffc0)
@@ -109,7 +107,7 @@
 ![Adobe Photoshop](https://img.shields.io/badge/Photoshop-0c3a24?style=for-the-badge&logo=adobephotoshop&logoColor=8dffc0)
 ![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-0c3a24?style=for-the-badge&logo=adobepremierepro&logoColor=8dffc0)
 
-<p align="center"><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-gaming.svg?v=3" alt="Gaming & Platforms" height="30"></p>
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-gaming.svg?v=4" alt="Gaming & Platforms" height="30"></p>
 
 ![Steam](https://img.shields.io/badge/Steam-0c3a24?style=for-the-badge&logo=steam&logoColor=8dffc0)
 ![Riot Games](https://img.shields.io/badge/Riot_Games-0c3a24?style=for-the-badge&logo=riot-games&logoColor=8dffc0)
@@ -121,27 +119,25 @@
 ![PSN](https://img.shields.io/badge/PSN-0c3a24?style=for-the-badge&logo=playstation&logoColor=8dffc0)
 ![Ubisoft](https://img.shields.io/badge/Ubisoft-0c3a24?style=for-the-badge&logo=ubisoft&logoColor=8dffc0)
 
-<p align="center"><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-hardware.svg?v=3" alt="Hardware" height="30"></p>
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-hardware.svg?v=4" alt="Hardware" height="30"></p>
 
 ![NVIDIA](https://img.shields.io/badge/NVIDIA-0c3a24?style=for-the-badge&logo=nvidia&logoColor=8dffc0)
 ![AMD](https://img.shields.io/badge/AMD-0c3a24?style=for-the-badge&logo=amd&logoColor=8dffc0)
 
-</div>
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/title-quote.svg?v=3" alt="Deep Learning With Deep Thoughts" width="100%">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/title-quote.svg?v=4" alt="Deep Learning With Deep Thoughts" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/quote.svg?v=3" alt="My model's accuracy: 99.9% confident it's wrong 100% of the time. - Every Data Scientist at 3 AM" width="100%">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/quote.svg?v=4" alt="My model's accuracy: 99.9% confident it's wrong 100% of the time. - Every Data Scientist at 3 AM" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/work.svg?v=3" alt="Latest projects and monthly contributions" width="100%">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/work.svg?v=4" alt="Latest projects and monthly contributions" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/title-social.svg?v=3" alt="Find Me Here" width="100%">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/title-social.svg?v=4" alt="Find Me Here" width="100%">
 </p>
 
 <p align="center">
@@ -153,5 +149,5 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/footer.svg?v=3" alt="Session closed. Thanks for stopping by." width="100%">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/footer.svg?v=4" alt="Session closed. Thanks for stopping by." width="100%">
 </p>
