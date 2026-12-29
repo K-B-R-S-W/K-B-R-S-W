@@ -6,33 +6,28 @@
   <a href="https://k-b-r-s-w.github.io/"><img src="./assets/portfolio.svg" alt="Portfolio" height="28"></a>
 </p>
 
-<h2 align="center">GitHub Stats</h2>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/stats.svg" alt="GitHub statistics and languages" width="100%">
 </p>
 
-<div align="center">
-  <img src="https://media2.giphy.com/media/VdXrFYcOikVGDe1bj4/giphy.gif" width="1000">
-</div>
+<p align="center">
+  <img src="./assets/deadline.gif" alt="Deadline animation" width="100%">
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/github-glow-dance.svg" alt="Green glow-stick dancers" width="100%">
 </p>
 
-<h2 align="center">GitHub Trophies</h2>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/trophies.svg" alt="GitHub trophies" width="100%">
 </p>
 
-<h1 align="center">
-<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXM5MDN4amVzamM3c3VzZDQ0NTlrNTJsODVrYXdjNTU4bTA4czY4ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/QssRqdp4BgLk8GMKiu/giphy.gif" width="30"/>
-Tech Stack & Tools
-<img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXM5MDN4amVzamM3c3VzZDQ0NTlrNTJsODVrYXdjNTU4bTA4czY4ZyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/QssRqdp4BgLk8GMKiu/giphy.gif" width="30"/>
-</h1>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/title-stack.svg" alt="Tech Stack and Tools" width="100%">
+</p>
 
-##### 👨‍💻 Languages
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-languages.svg" alt="Languages" height="30"></p>
+
 ![Python](https://img.shields.io/badge/Python-0c3a24?style=for-the-badge&logo=python&logoColor=8dffc0)
 ![Java](https://img.shields.io/badge/Java-0c3a24?style=for-the-badge&logo=java&logoColor=8dffc0)
 ![C](https://img.shields.io/badge/C-0c3a24?style=for-the-badge&logo=c&logoColor=8dffc0)
@@ -46,7 +41,8 @@ Tech Stack & Tools
 ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-0c3a24?style=for-the-badge&logo=windows-terminal&logoColor=8dffc0)
 ![.NET](https://img.shields.io/badge/.NET-0c3a24?style=for-the-badge&logo=dotnet&logoColor=8dffc0)
 
-##### ⚙️ Frameworks & Libraries
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-frameworks.svg" alt="Frameworks & Libraries" height="30"></p>
+
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-0c3a24?style=for-the-badge&logo=tensorflow&logoColor=8dffc0)
 ![Keras](https://img.shields.io/badge/Keras-0c3a24?style=for-the-badge&logo=keras&logoColor=8dffc0)
 ![NumPy](https://img.shields.io/badge/NumPy-0c3a24?style=for-the-badge&logo=numpy&logoColor=8dffc0)
@@ -62,7 +58,8 @@ Tech Stack & Tools
 ![Node.js](https://img.shields.io/badge/Node.js-0c3a24?style=for-the-badge&logo=node.js&logoColor=8dffc0)
 ![Yarn](https://img.shields.io/badge/Yarn-0c3a24?style=for-the-badge&logo=yarn&logoColor=8dffc0)
 
-##### 🧠 Data & Visualization
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-data.svg" alt="Data & Visualization" height="30"></p>
+
 ![MySQL](https://img.shields.io/badge/MySQL-0c3a24?style=for-the-badge&logo=mysql&logoColor=8dffc0)
 ![MongoDB](https://img.shields.io/badge/MongoDB-0c3a24?style=for-the-badge&logo=mongodb&logoColor=8dffc0)
 ![Power BI](https://img.shields.io/badge/PowerBI-0c3a24?style=for-the-badge&logo=powerbi&logoColor=8dffc0)
@@ -70,7 +67,8 @@ Tech Stack & Tools
 ![Snowflake](https://img.shields.io/badge/Snowflake-0c3a24?style=for-the-badge&logo=snowflake&logoColor=8dffc0)
 ![Firebase](https://img.shields.io/badge/Firebase-0c3a24?style=for-the-badge&logo=firebase&logoColor=8dffc0)
 
-##### 🔧 Tools & Platforms
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-tools.svg" alt="Tools & Platforms" height="30"></p>
+
 ![Git](https://img.shields.io/badge/Git-0c3a24?style=for-the-badge&logo=git&logoColor=8dffc0)
 ![GitHub](https://img.shields.io/badge/GitHub-0c3a24?style=for-the-badge&logo=github&logoColor=8dffc0)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0c3a24?style=for-the-badge&logo=github-actions&logoColor=8dffc0)
@@ -85,7 +83,8 @@ Tech Stack & Tools
 ![CMake](https://img.shields.io/badge/CMake-0c3a24?style=for-the-badge&logo=cmake&logoColor=8dffc0)
 ![Meta](https://img.shields.io/badge/Meta-0c3a24?style=for-the-badge&logo=meta&logoColor=8dffc0)
 
-##### ☁️ Cloud & Big Data
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-cloud.svg" alt="Cloud & Big Data" height="30"></p>
+
 ![AWS](https://img.shields.io/badge/AWS-0c3a24?style=for-the-badge&logo=amazon-aws&logoColor=8dffc0)
 ![Azure](https://img.shields.io/badge/Azure-0c3a24?style=for-the-badge&logo=microsoft-azure&logoColor=8dffc0)
 ![Apache](https://img.shields.io/badge/Apache-0c3a24?style=for-the-badge&logo=apache&logoColor=8dffc0)
@@ -95,18 +94,21 @@ Tech Stack & Tools
 ![Apache Hadoop](https://img.shields.io/badge/Apache_Hadoop-0c3a24?style=for-the-badge&logo=apachehadoop&logoColor=8dffc0)
 ![CUDA](https://img.shields.io/badge/CUDA-0c3a24?style=for-the-badge&logo=nvidia&logoColor=8dffc0)
 
-##### 🌐 IoT & Embedded
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-iot.svg" alt="IoT & Embedded" height="30"></p>
+
 ![ESP32](https://img.shields.io/badge/ESP32-0c3a24?style=for-the-badge&logo=esphome&logoColor=8dffc0)
 ![Arduino](https://img.shields.io/badge/Arduino-0c3a24?style=for-the-badge&logo=arduino&logoColor=8dffc0)
 
-##### 🎨 Design & Creative
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-design.svg" alt="Design & Creative" height="30"></p>
+
 ![Figma](https://img.shields.io/badge/Figma-0c3a24?style=for-the-badge&logo=figma&logoColor=8dffc0)
 ![Canva](https://img.shields.io/badge/Canva-0c3a24?style=for-the-badge&logo=Canva&logoColor=8dffc0)
 ![Adobe](https://img.shields.io/badge/Adobe-0c3a24?style=for-the-badge&logo=adobe&logoColor=8dffc0)
 ![Adobe Photoshop](https://img.shields.io/badge/Photoshop-0c3a24?style=for-the-badge&logo=adobephotoshop&logoColor=8dffc0)
 ![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-0c3a24?style=for-the-badge&logo=adobepremierepro&logoColor=8dffc0)
 
-##### 🎮 Gaming & Platforms
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-gaming.svg" alt="Gaming & Platforms" height="30"></p>
+
 ![Steam](https://img.shields.io/badge/Steam-0c3a24?style=for-the-badge&logo=steam&logoColor=8dffc0)
 ![Riot Games](https://img.shields.io/badge/Riot_Games-0c3a24?style=for-the-badge&logo=riot-games&logoColor=8dffc0)
 ![Epic Games](https://img.shields.io/badge/Epic_Games-0c3a24?style=for-the-badge&logo=epic-games&logoColor=8dffc0)
@@ -117,40 +119,26 @@ Tech Stack & Tools
 ![PSN](https://img.shields.io/badge/PSN-0c3a24?style=for-the-badge&logo=playstation&logoColor=8dffc0)
 ![Ubisoft](https://img.shields.io/badge/Ubisoft-0c3a24?style=for-the-badge&logo=ubisoft&logoColor=8dffc0)
 
-##### 🔧 Hardware
+<p><img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/label-hardware.svg" alt="Hardware" height="30"></p>
+
 ![NVIDIA](https://img.shields.io/badge/NVIDIA-0c3a24?style=for-the-badge&logo=nvidia&logoColor=8dffc0)
 ![AMD](https://img.shields.io/badge/AMD-0c3a24?style=for-the-badge&logo=amd&logoColor=8dffc0)
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/title-quote.svg" alt="Deep Learning With Deep Thoughts" width="100%">
+</p>
 
-# 💡 Deep Learning With Deep Thoughts
-
-<img width="700" height="250" alt="Deep Learning Deep Thoughts Banner" src="https://github.com/user-attachments/assets/beb2a901-79d8-4cf3-bd0e-1118d397c80c" />
-
-</div>
-
-<h2 align="center">Work and history</h2>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/quote.svg" alt="My model's accuracy: 99.9% confident it's wrong 100% of the time. - Every Data Scientist at 3 AM" width="100%">
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/work.svg" alt="Latest projects and monthly contributions" width="100%">
 </p>
 
-<!--RUNNING:START-->
-**Running now:** [Cosmetics_Exam](https://github.com/K-B-R-S-W/Cosmetics_Exam)
-<!--RUNNING:END-->
-
-<!--PROJECTS:START-->
-- **[Cosmetics_Exam](https://github.com/K-B-R-S-W/Cosmetics_Exam)**
-- **[Cosmetics_Media_Team](https://github.com/K-B-R-S-W/Cosmetics_Media_Team)**
-- **[Mist_Mountain_Hiking_Base](https://github.com/K-B-R-S-W/Mist_Mountain_Hiking_Base)**
-- **[Mist_Mountain_Android](https://github.com/K-B-R-S-W/Mist_Mountain_Android)**
-<!--PROJECTS:END-->
-
-<h1 align="center">
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHl0dmxmbXRrNnE5cHc1ZmI1cTl5c2l1M3M1cGxsamg5dTR4OW5yaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/1ZnC6WWOraXN3tBLpB/giphy.gif" width="80" />
-  Find Me Here
-  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHl0dmxmbXRrNnE5cHc1ZmI1cTl5c2l1M3M1cGxsamg5dTR4OW5yaSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/1ZnC6WWOraXN3tBLpB/giphy.gif" width="80" />
-</h1>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/title-social.svg" alt="Find Me Here" width="100%">
+</p>
 
 <p align="center">
   <a href="https://www.facebook.com/profile.php?id=100009831995174">
