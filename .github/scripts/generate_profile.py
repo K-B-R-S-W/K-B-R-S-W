@@ -254,7 +254,7 @@ def work(d):
     for i, repo in enumerate(d["latest"]):
         y, delay = 109 + i * 80, 0.6 + i * 0.16
         lang = repo["primaryLanguage"] or {}
-        meta = f"{lang.get('name', 'Docs')} · {repo['stargazerCount']:,} stars"
+        meta = lang.get("name", "Docs")
         body += rect(36, y, 6, 56, MINT)
         body += text(56, y + 13, clip(repo["name"] + "/", 34), 19, BRIGHT, delay, bold=True)
         body += text(634, y + 13, meta, 13.5, MINT, delay, end=True)
@@ -288,7 +288,8 @@ def bars():
     for key, value in TITLES.items():
         svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64">'
                f'<rect x="1" y="1" width="1198" height="62" rx="12" fill="{BG}" stroke="{DIM}" stroke-width="2"/>'
-               f'<g font-family="{FONT}">{text(30, 41, "$", 24, MID, bold=True)}{text(60, 41, value, 24, BRIGHT, bold=True)}</g></svg>\n')
+               f'<g font-family="{FONT}"><text x="600" y="41" font-size="24" font-weight="700" text-anchor="middle">'
+               f'<tspan fill="{MID}">$ </tspan><tspan fill="{BRIGHT}">{escape(value)}</tspan></text></g></svg>\n')
         (OUT / f"title-{key}.svg").write_text(svg, encoding="utf-8")
     for key, value in LABELS.items():
         width = 34 + round(len(value) * 9.7)
