@@ -1,7 +1,6 @@
 """Draw the terminal-style profile panels from live GitHub data (standard library only)."""
 import json
 import os
-import re
 import urllib.request
 from collections import Counter
 from datetime import date, datetime, timezone
@@ -40,9 +39,9 @@ query($login: String!, $cursor: String) {
       pageInfo { hasNextPage endCursor }
       nodes {
         name description url stargazerCount isArchived
-        primaryLanguage { name color }
+        primaryLanguage { name }
         languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
-          edges { size node { name color } }
+          edges { size node { name } }
         }
       }
     }
@@ -87,12 +86,12 @@ def summarise(user):
         best = max(best, streak)
         months[day["date"][:7]] += day["contributionCount"]
     repos = user["repositories"]["nodes"]
-    sizes, colors = Counter(), {}
+    sizes = Counter()
     for repo in repos:
         for edge in repo["languages"]["edges"]:
             sizes[edge["node"]["name"]] += edge["size"]
-            colors[edge["node"]["name"]] = edge["node"]["color"] or MID
     total = sum(sizes.values()) or 1
+    shades = ["#8dffc0", "#39ff88", "#2ee6a6", "#b6ff6b", "#3f9c6c", "#c9ffe0"]
     created = datetime.fromisoformat(user["createdAt"].replace("Z", "+00:00"))
     return {
         "years": (datetime.now(timezone.utc) - created).days // 365,
@@ -110,7 +109,7 @@ def summarise(user):
         "issues": user["issues"]["totalCount"],
         "commits": user["contributionsCollection"]["totalCommitContributions"],
         "repo_count": user["repositories"]["totalCount"],
-        "languages": [(n, s / total, colors[n]) for n, s in sizes.most_common(6)],
+        "languages": [(n, s / total, shades[i]) for i, (n, s) in enumerate(sizes.most_common(6))],
         "language_count": len(sizes),
         # The profile repo and archived repos are not "current work".
         "latest": [r for r in repos
@@ -256,7 +255,7 @@ def work(d):
         y, delay = 109 + i * 80, 0.6 + i * 0.16
         lang = repo["primaryLanguage"] or {}
         meta = f"{lang.get('name', 'Docs')} · {repo['stargazerCount']:,} stars"
-        body += rect(36, y, 6, 56, lang.get("color") or MID)
+        body += rect(36, y, 6, 56, MINT)
         body += text(56, y + 13, clip(repo["name"] + "/", 34), 19, BRIGHT, delay, bold=True)
         body += text(634, y + 13, meta, 13.5, MINT, delay, end=True)
         for n, line in enumerate(wrap(repo["description"] or "No description yet.", 64, 2)):
@@ -274,38 +273,47 @@ def work(d):
     terminal("work.svg", 470, f"{USER}: work | history", f"Latest projects: {names}", body)
 
 
+TITLES = {
+    "stack": "cat tech-stack-and-tools", "quote": "cat deep-learning-deep-thoughts", "social": "ls find-me-here/",
+}
+LABELS = {
+    "languages": "languages", "frameworks": "frameworks-and-libraries", "data": "data-and-visualization",
+    "tools": "tools-and-platforms", "cloud": "cloud-and-big-data", "iot": "iot-and-embedded",
+    "design": "design-and-creative", "gaming": "gaming-and-platforms", "hardware": "hardware",
+}
+
+
+def bars():
+    """Green replacements for the Markdown headings, which GitHub cannot recolour."""
+    for key, value in TITLES.items():
+        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64">'
+               f'<rect x="1" y="1" width="1198" height="62" rx="12" fill="{BG}" stroke="{DIM}" stroke-width="2"/>'
+               f'<g font-family="{FONT}">{text(30, 41, "$", 24, MID, bold=True)}{text(60, 41, value, 24, BRIGHT, bold=True)}</g></svg>\n')
+        (OUT / f"title-{key}.svg").write_text(svg, encoding="utf-8")
+    for key, value in LABELS.items():
+        width = 34 + round(len(value) * 9.7)
+        svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="30">'
+               f'<rect x=".5" y=".5" width="{width - 1}" height="29" rx="6" fill="{BG}" stroke="{DIM}"/>'
+               f'<g font-family="{FONT}">{text(10, 20, "#", 15, MID, bold=True)}'
+               f'{text(24, 20, value, 15, MINT, bold=True, extra=f' textLength="{width - 34}" lengthAdjust="spacingAndGlyphs"')}</g></svg>\n')
+        (OUT / f"label-{key}.svg").write_text(svg, encoding="utf-8")
+
+
+def quote():
+    lines = ["\u201cMy model\u2019s accuracy: 99.9% confident", "it\u2019s wrong 100% of the time.\u201d"]
+    body = command(36, "fortune --data-science")
+    for i, line in enumerate(lines):
+        body += text(600, 148 + i * 52, line, 36, BRIGHT, 0.5 + i * 0.3, bold=True, extra=' text-anchor="middle"')
+    body += text(600, 262, "\u2013 Every Data Scientist at 3 AM", 20, MINT, 1.2, extra=' text-anchor="middle"')
+    terminal("quote.svg", 300, f"{USER}: deep thoughts", " ".join(lines), body)
+
+
 def footer():
     message = "Session closed. Thanks for stopping by."
     body = text(44, 90, "$ exit", 18, MINT, bold=True)
     body += text(600, 148, message, 34, BRIGHT, 0.5, bold=True, extra=' text-anchor="middle"')
     body += rect(150, 180, 900, 2, MID, 0.8, "grow")
     terminal("footer.svg", 220, f"{USER}: session closed", message, body)
-
-
-def replace_block(readme, name, content):
-    pattern = re.compile(f"(<!--{name}:START-->\n).*?(<!--{name}:END-->)", re.S)
-    if not pattern.search(readme):
-        raise RuntimeError(f"README is missing the {name} markers")
-    return pattern.sub(lambda m: f"{m[1]}{content}\n{m[2]}", readme)
-
-
-def update_readme(d):
-    """Rewrite the project links. The text changes only when the repo list or a description does."""
-    path = ROOT / "README.md"
-    readme = path.read_text(encoding="utf-8")
-    if not d["latest"]:
-        return
-    def safe(value):
-        return escape(clip(value, 140)).replace("[", "&#91;").replace("]", "&#93;")
-    projects = "\n".join(
-        f"- **[{r['name']}]({r['url']})**" + (f" · {safe(r['description'])}" if r["description"] else "")
-        for r in d["latest"])
-    newest = d["latest"][0]
-    running = f"**Running now:** [{newest['name']}]({newest['url']})"
-    if newest["description"]:
-        running += f": {safe(newest['description'])}"
-    updated = replace_block(replace_block(readme, "RUNNING", running), "PROJECTS", projects)
-    path.write_text(updated, encoding="utf-8")
 
 
 def main():
@@ -316,7 +324,8 @@ def main():
     trophies(data)
     work(data)
     footer()
-    update_readme(data)
+    quote()
+    bars()
 
 
 if __name__ == "__main__":
