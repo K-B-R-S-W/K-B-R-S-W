@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://k-b-r-s-w.github.io/"><img src="./assets/portfolio.svg" alt="Portfolio" height="28"></a>
+  <a href="https://k-b-r-s-w.github.io/"><img src="./assets/portfolio.svg" alt="Portfolio" height="52"></a>
 </p>
 
 <p align="center">
