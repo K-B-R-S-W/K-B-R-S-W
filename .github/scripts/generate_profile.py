@@ -233,12 +233,29 @@ def trophies(d):
             ("Stars", d["stars"], (10, 50, 200)), ("Experience", d["years"], (2, 4, 7))]
     body = command(36, "ls trophies/")
     cup = "M-22-26h44v12c0 17-9 28-18 31v9h12v9h-36v-9h12v-9c-9-3-14-14-14-31zM-22-20h-11c0 13 5 19 13 21M22-20h11c0 13-5 19-13 21"
+    body += f'''<style>
+.rise{{animation:rise .7s cubic-bezier(.16,1,.3,1) backwards}}
+@keyframes rise{{from{{opacity:0;transform:translateY(22px)}}}}
+.shine{{animation:shine 6s ease-in-out infinite backwards}}
+@keyframes shine{{0%{{transform:translateX(0)}}22%,100%{{transform:translateX(160px)}}}}
+.halo{{opacity:.3;animation:halo 3.2s ease-in-out infinite}}
+@keyframes halo{{50%{{opacity:.9}}}}
+@media (prefers-reduced-motion: reduce){{*{{animation:none !important}}}}
+</style>
+<defs><clipPath id="cup"><path d="{cup}"/></clipPath>
+<linearGradient id="light" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{BRIGHT}" stop-opacity="0"/><stop offset=".5" stop-color="{BRIGHT}" stop-opacity=".75"/><stop offset="1" stop-color="{BRIGHT}" stop-opacity="0"/></linearGradient></defs>'''
     for i, (name, value, levels) in enumerate(cups):
         x, delay = 108 + i * 197, 0.4 + i * 0.12
         rank = ["C", "B", "A", "S"][sum(value >= level for level in levels)]
-        body += f'<g class="pr" style="animation-delay:{delay:.2f}s">'
+        body += f'<g class="rise" style="animation-delay:{delay:.2f}s">'
         body += f'<rect x="{x - 90}" y="98" width="180" height="182" rx="10" fill="{DIM}" fill-opacity=".35" stroke="{MID}"/>'
         body += f'<path transform="translate({x} 143)" d="{cup}" fill="{DIM}" stroke="{MINT}" stroke-width="2.4"/>'
+        # A band of light crosses each cup in turn; it rests outside the clip between passes.
+        body += (f'<g transform="translate({x} 143)" clip-path="url(#cup)"><g transform="skewX(-20)">'
+                 f'<rect class="shine" style="animation-delay:{1.4 + i * 0.35:.2f}s" x="-90" y="-34" width="26" height="70" fill="url(#light)"/></g></g>')
+        if rank == "S":
+            body += (f'<g class="halo" fill="none" stroke="{MINT}"><rect x="{x - 90}" y="98" width="180" height="182" rx="10" stroke-width="7" stroke-opacity=".25"/>'
+                     f'<rect x="{x - 90}" y="98" width="180" height="182" rx="10" stroke-width="2"/></g>')
         body += text(x, 147, rank, 22, BRIGHT, bold=True, extra=' text-anchor="middle"')
         body += text(x, 205, name, 15, MINT, bold=True, extra=' text-anchor="middle"')
         body += text(x, 246, f"{value:,}", 28, BRIGHT, bold=True, extra=' text-anchor="middle"')
