@@ -1,0 +1,54 @@
+name: Profile panels
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # hourly; off the top of the hour, when GitHub is busiest
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-panels
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Draw glow dance
+        run: python .github/scripts/generate_glow_stick_dance.py
+
+      - name: Draw panels and update project links
+        run: python .github/scripts/generate_profile.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+
+      - name: Publish images to the output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: output
+          commit_message: "Update profile panels [skip ci]"
+
+      - name: Commit README if the project list changed
+        run: |
+          git diff --quiet -- README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update latest projects [skip ci]" -- README.md
+          git pull --rebase --autostash
+          git push
