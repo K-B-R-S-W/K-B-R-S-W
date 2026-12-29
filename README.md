@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/trophies.svg?v=4" alt="GitHub trophies" width="100%">
+  <img src="https://raw.githubusercontent.com/K-B-R-S-W/K-B-R-S-W/output/trophies.svg?v=6" alt="GitHub trophies" width="100%">
 </p>
 
 <p align="center">
